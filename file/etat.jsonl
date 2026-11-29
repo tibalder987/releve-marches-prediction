@@ -146,3 +146,4 @@
 {"debut": "2026-11-28T22:21:38Z", "fin": "2026-11-28T23:16:38Z", "lignes": 2018, "marches": 123, "http": {"ok": 1711, "echecs": 0, "derniere_erreur": ""}}
 {"debut": "2026-11-28T23:16:41Z", "fin": "2026-11-29T00:11:41Z", "lignes": 1847, "marches": 112, "http": {"ok": 1717, "echecs": 0, "derniere_erreur": ""}}
 {"debut": "2026-11-29T00:11:44Z", "fin": "2026-11-29T01:06:44Z", "lignes": 1907, "marches": 120, "http": {"ok": 1750, "echecs": 0, "derniere_erreur": ""}}
+{"debut": "2026-11-29T01:06:48Z", "fin": "2026-11-29T02:01:48Z", "lignes": 1951, "marches": 120, "http": {"ok": 1693, "echecs": 0, "derniere_erreur": ""}}
