@@ -1,13 +1,13 @@
-règlements lus : 0/16793
-règlements lus : 2000/16793
-règlements lus : 4000/16793
-règlements lus : 6000/16793
-règlements lus : 8000/16793
-règlements lus : 10000/16793
-règlements lus : 12000/16793
-règlements lus : 14000/16793
-règlements lus : 16000/16793
-1449141 observations, 16793 marchés, 15495 réglés
+règlements lus : 0/17240
+règlements lus : 2000/17240
+règlements lus : 4000/17240
+règlements lus : 6000/17240
+règlements lus : 8000/17240
+règlements lus : 10000/17240
+règlements lus : 12000/17240
+règlements lus : 14000/17240
+règlements lus : 16000/17240
+1513439 observations, 17240 marchés, 16130 réglés
 
 Règle F1 football, 2-4 h après le coup d'envoi, milieu 0,990-0,995 : 119 achats
   mise   100 $ : 118 achats, 0 pertes, réussite 100.00 %, perte 0.00-3.15 %, rendement net 0.29 %
@@ -23,8 +23,8 @@ Règle F2 football plus/moins, 2-4 h après le coup d'envoi, milieu 0,990-0,995 
 
 Règle C1 crypto, après la fin prévue, milieu 0,990-0,995 : 0 achats
 
-Règle T0 témoin : tous marchés, toutes fenêtres, milieu 0,990-0,995 : 6898 achats
-  mise   100 $ : 6846 achats, 39 pertes, réussite 99.43 %, perte 0.42-0.78 %, rendement net -0.28 %
-  mise   500 $ : 6846 achats, 39 pertes, réussite 99.43 %, perte 0.42-0.78 %, rendement net -0.36 %
-  mise  1000 $ : 6846 achats, 39 pertes, réussite 99.43 %, perte 0.42-0.78 %, rendement net -0.44 %
-  mise  2500 $ : 6846 achats, 39 pertes, réussite 99.43 %, perte 0.42-0.78 %, rendement net -0.56 %
+Règle T0 témoin : tous marchés, toutes fenêtres, milieu 0,990-0,995 : 7194 achats
+  mise   100 $ : 7141 achats, 39 pertes, réussite 99.45 %, perte 0.40-0.75 %, rendement net -0.26 %
+  mise   500 $ : 7141 achats, 39 pertes, réussite 99.45 %, perte 0.40-0.75 %, rendement net -0.33 %
+  mise  1000 $ : 7141 achats, 39 pertes, réussite 99.45 %, perte 0.40-0.75 %, rendement net -0.41 %
+  mise  2500 $ : 7141 achats, 39 pertes, réussite 99.45 %, perte 0.40-0.75 %, rendement net -0.52 %
