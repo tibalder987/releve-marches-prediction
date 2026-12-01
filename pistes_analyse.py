@@ -183,31 +183,59 @@ def piste1_net(d, B=2000):
         print("plus fortes pertes sur ordres servis (+60 min, $/jour, non pondéré) :", [round(x["mk60"]) for x in top[:5]],
               "; plus forts gains :", [round(x["mk60"]) for x in top[-5:]])
     if len(days) >= 2:
-        # Moyenne des jours. Deux intervalles : jours indépendants (rééchantillonnage séparé de chaque jour) et jours
-        # parfaitement liés (moyenne des bornes de chaque jour, le plus large possible). La réalité est entre les deux :
-        # une partie des marchés est commune aux tirages, et les deux premières fenêtres se recouvrent.
-        n = len(days)
-        rew, cap = sum(x["rew"] for x in days) / n, sum(x["cap"] for x in days) / n
-        print(f"\n=== Piste 1, moyenne de {n} jours (fenêtres : " + " ; ".join(f"{hm((x['t'] - x['h'] * 3600) * 1000)} -> {hm((x['t'] - 3600) * 1000)}" for x in days) + " UTC)")
-        print(f"récompenses moyennes {rew:.0f} $/jour ; capital posé moyen {cap:.0f} $ ; soit {pct(rew / cap)} par jour avant pertes sur ordres servis")
-        rnd = random.Random(12)
-        for key, label in (("mk5", "+5 min"), ("mk60", "+60 min"), ("mkfin", "fin de fenêtre")):
-            ests, los, his, boots = [], [], [], []
-            for x in days:
-                est = sum(x["w"][k] * sum(m[key] for m in v) for k, v in x["by"].items())
-                bs = sorted(sum(x["w"][k] * sum(v[rnd.randrange(len(v))][key] for _ in v) for k, v in x["by"].items()) for _ in range(B))
-                ests.append(est)
-                los.append(bs[int(B * .025)])
-                his.append(bs[int(B * .975) - 1])
-                rnd.shuffle(bs)
-                boots.append(bs)
-            mean = sum(ests) / n
-            ind = sorted(sum(b[i] for b in boots) / n for i in range(B))
-            lo_i, hi_i = ind[int(B * .025)], ind[int(B * .975) - 1]
-            lo_l, hi_l = sum(los) / n, sum(his) / n
-            print(f"horizon {label:14s}: résultat sur ordres servis {mean:10.0f} $/jour ; avec les récompenses {mean + rew:10.0f} $/jour, soit {pct((mean + rew) / cap)} du capital posé par jour ; "
-                  f"IC 95 % jours indépendants {pct((lo_i + rew) / cap)} / {pct((hi_i + rew) / cap)} ({lo_i + rew:.0f} / {hi_i + rew:.0f} $) ; "
-                  f"jours liés {pct((lo_l + rew) / cap)} / {pct((hi_l + rew) / cap)} ({lo_l + rew:.0f} / {hi_l + rew:.0f} $)")
+        _moyenne(days, B, "tous les jours")
+        if len(days) >= 3:
+            # contrôle : sans le premier jour, dont la fenêtre recouvre celle du deuxième
+            _moyenne(days[1:], B, "sans le jour 1")
+
+
+T975 = [0, 12.706, 4.303, 3.182, 2.776, 2.571, 2.447, 2.365, 2.306, 2.262, 2.228, 2.201, 2.179, 2.160, 2.145, 2.131, 2.120, 2.110, 2.101, 2.093, 2.086]
+
+
+def _moyenne(days, B, titre):
+    """Moyenne des jours, avec trois intervalles à 95 %.
+
+    Jours indépendants : rééchantillonnage séparé des marchés de chaque jour. Jours liés : moyenne des bornes de chaque
+    jour, le plus large possible. Student : les soldes quotidiens pris comme unités. La réalité est entre les deux
+    premiers : une partie des marchés est commune aux tirages, et les deux premières fenêtres se recouvrent.
+    Règle fixée le 28/11/2026 : gain retenu si l'intervalle « jours liés » exclut zéro à 60 minutes et en fin de fenêtre ;
+    perte retenue si l'intervalle « jours indépendants » est entièrement sous zéro à ces deux horizons ; sinon non concluant.
+    """
+    import random
+    n = len(days)
+    rew, cap = sum(x["rew"] for x in days) / n, sum(x["cap"] for x in days) / n
+    print(f"\n=== Piste 1, moyenne de {n} jours, {titre} (fenêtres : " + " ; ".join(f"{hm((x['t'] - x['h'] * 3600) * 1000)} -> {hm((x['t'] - 3600) * 1000)}" for x in days) + " UTC)")
+    print(f"récompenses moyennes {rew:.0f} $/jour ; capital posé moyen {cap:.0f} $ ; soit {pct(rew / cap)} par jour avant pertes sur ordres servis")
+    rnd = random.Random(12)
+    res = {}
+    for key, label in (("mk5", "+5 min"), ("mk60", "+60 min"), ("mkfin", "fin de fenêtre")):
+        ests, los, his, boots = [], [], [], []
+        for x in days:
+            est = sum(x["w"][k] * sum(m[key] for m in v) for k, v in x["by"].items())
+            bs = sorted(sum(x["w"][k] * sum(v[rnd.randrange(len(v))][key] for _ in v) for k, v in x["by"].items()) for _ in range(B))
+            ests.append(est)
+            los.append(bs[int(B * .025)])
+            his.append(bs[int(B * .975) - 1])
+            rnd.shuffle(bs)
+            boots.append(bs)
+        mean = sum(ests) / n
+        ind = sorted(sum(b[i] for b in boots) / n for i in range(B))
+        lo_i, hi_i = ind[int(B * .025)], ind[int(B * .975) - 1]
+        lo_l, hi_l = sum(los) / n, sum(his) / n
+        daily = [(e + x["rew"]) / x["cap"] for e, x in zip(ests, days)]
+        md = sum(daily) / n
+        sd = (sum((v - md) ** 2 for v in daily) / (n - 1)) ** 0.5
+        half = T975[min(n - 1, 20)] * sd / n ** 0.5
+        res[key] = ((lo_i + rew) / cap, (hi_i + rew) / cap, (lo_l + rew) / cap, (hi_l + rew) / cap)
+        print(f"horizon {label:14s}: résultat sur ordres servis {mean:10.0f} $/jour ; avec les récompenses {mean + rew:10.0f} $/jour, soit {pct((mean + rew) / cap)} du capital posé par jour ; "
+              f"IC 95 % jours indépendants {pct((lo_i + rew) / cap)} / {pct((hi_i + rew) / cap)} ({lo_i + rew:.0f} / {hi_i + rew:.0f} $) ; "
+              f"jours liés {pct((lo_l + rew) / cap)} / {pct((hi_l + rew) / cap)} ({lo_l + rew:.0f} / {hi_l + rew:.0f} $) ; "
+              f"Student sur les soldes quotidiens : {pct(md)} ({pct(md - half)} / {pct(md + half)}) ; soldes quotidiens : " + ", ".join(f"{100 * v:+.3f}" for v in daily))
+    gain = res["mk60"][2] > 0 and res["mkfin"][2] > 0
+    perte = res["mk60"][1] < 0 and res["mkfin"][1] < 0
+    print("règle du 28/11/2026 :", "GAIN RETENU" if gain else "PERTE RETENUE" if perte else "NON CONCLUANT",
+          f"(jours liés, borne basse à 60 min {pct(res['mk60'][2])}, en fin de fenêtre {pct(res['mkfin'][2])} ; "
+          f"jours indépendants, borne haute à 60 min {pct(res['mk60'][1])}, en fin de fenêtre {pct(res['mkfin'][1])})")
 
 
 def _oui(recs, ev):
