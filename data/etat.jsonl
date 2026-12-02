@@ -246,3 +246,4 @@
 {"debut": "2026-12-02T17:14:48.498696+00:00", "fin": "2026-12-02T18:10:10.789056+00:00", "cycles": 96, "observations": 6263, "issues_candidates": 1003, "marches_connus": 28753, "http": {"ok": 1596, "echecs": 0, "derniere_erreur": ""}}
 {"debut": "2026-12-02T18:10:39.828745+00:00", "fin": "2026-12-02T19:05:43.861434+00:00", "cycles": 93, "observations": 6882, "issues_candidates": 1281, "marches_connus": 28914, "http": {"ok": 1914, "echecs": 0, "derniere_erreur": ""}}
 {"debut": "2026-12-02T19:05:49.784356+00:00", "fin": "2026-12-02T20:01:18.964325+00:00", "cycles": 88, "observations": 7007, "issues_candidates": 1718, "marches_connus": 29110, "http": {"ok": 2536, "echecs": 0, "derniere_erreur": ""}}
+{"debut": "2026-12-02T20:01:23.792644+00:00", "fin": "2026-12-02T20:57:02.342357+00:00", "cycles": 85, "observations": 8225, "issues_candidates": 1890, "marches_connus": 29280, "http": {"ok": 2914, "echecs": 0, "derniere_erreur": ""}}
