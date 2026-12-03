@@ -1,15 +1,15 @@
-règlements lus : 0/21175
-règlements lus : 2000/21175
-règlements lus : 4000/21175
-règlements lus : 6000/21175
-règlements lus : 8000/21175
-règlements lus : 10000/21175
-règlements lus : 12000/21175
-règlements lus : 14000/21175
-règlements lus : 16000/21175
-règlements lus : 18000/21175
-règlements lus : 20000/21175
-1917559 observations, 21175 marchés, 20554 réglés
+règlements lus : 0/21484
+règlements lus : 2000/21484
+règlements lus : 4000/21484
+règlements lus : 6000/21484
+règlements lus : 8000/21484
+règlements lus : 10000/21484
+règlements lus : 12000/21484
+règlements lus : 14000/21484
+règlements lus : 16000/21484
+règlements lus : 18000/21484
+règlements lus : 20000/21484
+1956086 observations, 21484 marchés, 20778 réglés
 
 Règle F1 football, 2-4 h après le coup d'envoi, milieu 0,990-0,995 : 137 achats
   mise   100 $ : 136 achats, 0 pertes, réussite 100.00 %, perte -0.00-2.75 %, rendement net 0.29 %
@@ -25,8 +25,8 @@ Règle F2 football plus/moins, 2-4 h après le coup d'envoi, milieu 0,990-0,995 
 
 Règle C1 crypto, après la fin prévue, milieu 0,990-0,995 : 0 achats
 
-Règle T0 témoin : tous marchés, toutes fenêtres, milieu 0,990-0,995 : 9318 achats
-  mise   100 $ : 9247 achats, 53 pertes, réussite 99.43 %, perte 0.44-0.75 %, rendement net -0.25 %
-  mise   500 $ : 9247 achats, 53 pertes, réussite 99.43 %, perte 0.44-0.75 %, rendement net -0.29 %
-  mise  1000 $ : 9247 achats, 53 pertes, réussite 99.43 %, perte 0.44-0.75 %, rendement net -0.36 %
-  mise  2500 $ : 9247 achats, 53 pertes, réussite 99.43 %, perte 0.44-0.75 %, rendement net -0.46 %
+Règle T0 témoin : tous marchés, toutes fenêtres, milieu 0,990-0,995 : 9433 achats
+  mise   100 $ : 9362 achats, 54 pertes, réussite 99.42 %, perte 0.44-0.75 %, rendement net -0.25 %
+  mise   500 $ : 9362 achats, 54 pertes, réussite 99.42 %, perte 0.44-0.75 %, rendement net -0.29 %
+  mise  1000 $ : 9362 achats, 54 pertes, réussite 99.42 %, perte 0.44-0.75 %, rendement net -0.36 %
+  mise  2500 $ : 9362 achats, 54 pertes, réussite 99.42 %, perte 0.44-0.75 %, rendement net -0.45 %
