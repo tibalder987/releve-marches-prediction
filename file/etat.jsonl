@@ -299,3 +299,4 @@
 {"debut": "2026-12-04T18:55:07Z", "fin": "2026-12-04T19:50:07Z", "lignes": 1832, "marches": 144, "http": {"ok": 1920, "echecs": 0, "derniere_erreur": ""}}
 {"debut": "2026-12-04T19:50:11Z", "fin": "2026-12-04T20:45:11Z", "lignes": 1953, "marches": 144, "http": {"ok": 1668, "echecs": 0, "derniere_erreur": ""}}
 {"debut": "2026-12-04T20:45:39Z", "fin": "2026-12-04T21:40:39Z", "lignes": 1842, "marches": 124, "http": {"ok": 1594, "echecs": 0, "derniere_erreur": ""}}
+{"debut": "2026-12-04T21:40:44Z", "fin": "2026-12-04T22:35:44Z", "lignes": 1888, "marches": 128, "http": {"ok": 1499, "echecs": 1, "derniere_erreur": "TimeoutError The read operation timed out"}}
