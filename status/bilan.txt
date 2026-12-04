@@ -1,16 +1,16 @@
-règlements lus : 0/22863
-règlements lus : 2000/22863
-règlements lus : 4000/22863
-règlements lus : 6000/22863
-règlements lus : 8000/22863
-règlements lus : 10000/22863
-règlements lus : 12000/22863
-règlements lus : 14000/22863
-règlements lus : 16000/22863
-règlements lus : 18000/22863
-règlements lus : 20000/22863
-règlements lus : 22000/22863
-2092580 observations, 22863 marchés, 22177 réglés
+règlements lus : 0/23334
+règlements lus : 2000/23334
+règlements lus : 4000/23334
+règlements lus : 6000/23334
+règlements lus : 8000/23334
+règlements lus : 10000/23334
+règlements lus : 12000/23334
+règlements lus : 14000/23334
+règlements lus : 16000/23334
+règlements lus : 18000/23334
+règlements lus : 20000/23334
+règlements lus : 22000/23334
+2127808 observations, 23334 marchés, 22621 réglés
 
 Règle F1 football, 2-4 h après le coup d'envoi, milieu 0,990-0,995 : 147 achats
   mise   100 $ : 146 achats, 0 pertes, réussite 100.00 %, perte -0.00-2.56 %, rendement net 0.28 %
@@ -26,8 +26,8 @@ Règle F2 football plus/moins, 2-4 h après le coup d'envoi, milieu 0,990-0,995 
 
 Règle C1 crypto, après la fin prévue, milieu 0,990-0,995 : 0 achats
 
-Règle T0 témoin : tous marchés, toutes fenêtres, milieu 0,990-0,995 : 10119 achats
-  mise   100 $ : 10041 achats, 57 pertes, réussite 99.43 %, perte 0.44-0.73 %, rendement net -0.25 %
-  mise   500 $ : 10041 achats, 57 pertes, réussite 99.43 %, perte 0.44-0.73 %, rendement net -0.29 %
-  mise  1000 $ : 10041 achats, 57 pertes, réussite 99.43 %, perte 0.44-0.73 %, rendement net -0.36 %
-  mise  2500 $ : 10041 achats, 57 pertes, réussite 99.43 %, perte 0.44-0.73 %, rendement net -0.44 %
+Règle T0 témoin : tous marchés, toutes fenêtres, milieu 0,990-0,995 : 10368 achats
+  mise   100 $ : 10290 achats, 59 pertes, réussite 99.43 %, perte 0.44-0.74 %, rendement net -0.25 %
+  mise   500 $ : 10290 achats, 59 pertes, réussite 99.43 %, perte 0.44-0.74 %, rendement net -0.30 %
+  mise  1000 $ : 10290 achats, 59 pertes, réussite 99.43 %, perte 0.44-0.74 %, rendement net -0.36 %
+  mise  2500 $ : 10290 achats, 59 pertes, réussite 99.43 %, perte 0.44-0.74 %, rendement net -0.45 %
