@@ -72,3 +72,4 @@
 {"debut": "2026-12-06T07:25:56Z", "fin": "2026-12-06T07:32:17Z", "observes": 26871, "a_demander": 745, "demandes": 745, "nouveaux_regles": 61, "regles_total": 26187, "echecs": 0, "arret_api": false, "derniere_erreur": ""}
 {"debut": "2026-12-06T08:21:00Z", "fin": "2026-12-06T08:27:20Z", "observes": 26923, "a_demander": 736, "demandes": 736, "nouveaux_regles": 40, "regles_total": 26227, "echecs": 0, "arret_api": false, "derniere_erreur": ""}
 {"debut": "2026-12-06T09:16:22Z", "fin": "2026-12-06T09:22:42Z", "observes": 26962, "a_demander": 735, "demandes": 735, "nouveaux_regles": 79, "regles_total": 26306, "echecs": 0, "arret_api": false, "derniere_erreur": ""}
+{"debut": "2026-12-06T10:11:27Z", "fin": "2026-12-06T10:17:42Z", "observes": 26993, "a_demander": 687, "demandes": 687, "nouveaux_regles": 21, "regles_total": 26327, "echecs": 0, "arret_api": false, "derniere_erreur": ""}
