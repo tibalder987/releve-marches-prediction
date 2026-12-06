@@ -338,3 +338,4 @@
 {"debut": "2026-12-06T08:21:00Z", "fin": "2026-12-06T09:16:00Z", "lignes": 1693, "marches": 120, "http": {"ok": 1534, "echecs": 0, "derniere_erreur": ""}}
 {"debut": "2026-12-06T09:16:22Z", "fin": "2026-12-06T10:11:22Z", "lignes": 1644, "marches": 112, "http": {"ok": 1532, "echecs": 0, "derniere_erreur": ""}}
 {"debut": "2026-12-06T10:11:27Z", "fin": "2026-12-06T11:06:28Z", "lignes": 1767, "marches": 120, "http": {"ok": 1688, "echecs": 1, "derniere_erreur": "ConnectionResetError [Errno 104] Connection reset by peer"}}
+{"debut": "2026-12-06T11:06:31Z", "fin": "2026-12-06T12:01:31Z", "lignes": 1606, "marches": 120, "http": {"ok": 1871, "echecs": 0, "derniere_erreur": ""}}
