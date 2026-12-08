@@ -54,7 +54,7 @@ usl ecu uru par ven bol mex ligamx bra bra2 chi lib sud col per1 fifwc fif uefa 
 j1100 j2100 chi1 spl egy1 nor sea cdr fac efl mar1 ind1 tha1 chn1 jpn kor1 isl fin1 rugby nrl afl""".split())
 SPORT_TXT = re.compile(r" vs\.? | win on |o/u|over/under|spread|handicap|both teams to score|exact score|\(-?\d+\.5\)|"
                        r"total (?:goals|points|kills|maps|games|sets|runs)|map \d|game \d winner|set \d winner", re.I)
-CRYPTO_TXT = re.compile(r"up or down|bitcoin|\bbtc\b|ethereum|\beth\b|solana|\bsol\b|\bxrp\b|dogecoin|\bdoge\b|\bbnb\b|"
+CRYPTO_TXT = re.compile(r"bitcoin|\bbtc\b|ethereum|\beth\b|solana|\bsol\b|\bxrp\b|dogecoin|\bdoge\b|\bbnb\b|"
                         r"crypto|\bhype\b|cardano|\bada\b|litecoin|\bltc\b", re.I)
 METEO_TXT = re.compile(r"temperature|°|precipitation|rainfall|snowfall|\binches of (?:rain|snow)", re.I)
 
@@ -106,18 +106,21 @@ def tms(s):
 
 
 def classe(m):
-    """sport, crypto, meteo ou autres. Sport : type de frais sport, heure de début, type de marché sportif, préfixe de
-    ligue dans l'adresse de l'événement, ou intitulé de match. Les marchés de sport sans heure de début (saison,
-    championnat) sont classés sport et écartés des deux règles."""
+    """sport, crypto, meteo ou autres, d'après le contenu du marché (règle : « marché de sport » pour R1, « hors sport,
+    crypto et météo » pour R2). L'heure de début ne sert pas à classer : l'API en donne aussi à des marchés météo,
+    boursiers ou de publications (corrigé le 08/12/2026, voir recherche/REGLE_TEST_correction.md). Les marchés de
+    sport sans heure de début (saison, championnat) sont écartés des deux règles."""
     ft = m.get("ft") or ""
     q = m.get("q") or ""
     lg = (m.get("ev") or "").split("-")[0].lower()
-    if ft.startswith("sports") or m.get("gst") or m.get("smt") or lg in SPORT_LIGUES or SPORT_TXT.search(q):
+    if ft.startswith("sports"):
         return "sport"
-    if ft.startswith("crypto") or CRYPTO_TXT.search(q):
-        return "crypto"
     if ft.startswith("weather") or METEO_TXT.search(q):
         return "meteo"
+    if ft.startswith("crypto") or CRYPTO_TXT.search(q):
+        return "crypto"
+    if m.get("smt") or lg in SPORT_LIGUES or SPORT_TXT.search(q):
+        return "sport"
     return "autres"
 
 
@@ -266,6 +269,7 @@ def charger_marches(d):
             for line in f:
                 try:
                     m = json.loads(line)
+                    m["k"] = classe(m)          # classement recalculé avec la version en vigueur
                     ms[m["id"]] = m
                 except Exception:
                     pass
@@ -401,7 +405,7 @@ def main():
     if done[0] == 0 and os.path.exists(out_path) and os.path.getsize(out_path) < 100:
         os.remove(out_path)
     total_elig = sum(1 for m in ms.values() if debut_lecture(m) is not None)
-    reste = total_elig - len(fait) - done[0]
+    reste = total_elig - len(fait & {i for i, m in ms.items() if debut_lecture(m) is not None}) - done[0]
     etat = {"debut": datetime.fromtimestamp(t0, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "fin": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "essai": essai,
             "fenetres_lues": len(faites), "fenetres_total": len(toutes), "marches_listes": len(ms), "marches_eligibles": total_elig,
