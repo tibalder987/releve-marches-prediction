@@ -157,7 +157,55 @@ def start_pistes():
     return children
 
 
+def recherche():
+    """Mode recherche : si recherche.json existe à côté de ce script, ses commandes remplacent la mesure de file.
+
+    Sert après la fin des relevés (07/12/2026) à lire des données publiques depuis GitHub sans nouvelle tâche.
+    recherche.json est une liste de commandes [script, argument, ...] ; {dir} y vaut <dir>/recherche et {seconds}
+    la durée de la tranche moins 150 s (200 s pour la toute première tranche, qui sert d'essai).
+    Rend None si le mode n'est pas actif ; sinon 0 si une commande demande une autre tranche (code 4), 3 sinon.
+    """
+    import subprocess
+    here = os.path.dirname(os.path.abspath(__file__))
+    path = os.path.join(here, "recherche.json")
+    if not os.path.exists(path):
+        return None
+    try:
+        cmds = json.load(open(path))
+    except Exception:
+        return 3
+    arg = lambda k, d: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else d
+    out = os.path.join(arg("--dir", "file"), "recherche")
+    os.makedirs(out, exist_ok=True)
+    seconds = max(120.0, float(arg("--max-seconds", 3300)) - 150)
+    if not os.path.exists(os.path.join(out, "etat.jsonl")):
+        seconds = 200.0
+    procs = []
+    for n, cmd in enumerate(cmds):
+        script = os.path.join(here, os.path.basename(str(cmd[0])))
+        if not os.path.exists(script):
+            continue
+        argv = [str(x).replace("{dir}", out).replace("{seconds}", str(seconds)) for x in cmd[1:]]
+        log = open(os.path.join(out, f"journal-{n}.txt"), "a")
+        procs.append(subprocess.Popen([sys.executable, script] + argv, stdout=log, stderr=log))
+    codes = []
+    t_end = time.time() + seconds + 140
+    for p in procs:
+        try:
+            codes.append(p.wait(timeout=max(1.0, t_end - time.time())))
+        except Exception:
+            try:
+                p.kill()
+            except Exception:
+                pass
+            codes.append(-1)
+    return 0 if 4 in codes else 3
+
+
 if __name__ == "__main__":
+    code = recherche()
+    if code is not None:
+        sys.exit(code)
     children = start_pistes()
     try:
         main()
