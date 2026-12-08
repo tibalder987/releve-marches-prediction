@@ -1,1 +1,2 @@
 {"debut": "2026-12-08T04:37:01Z", "fin": "2026-12-08T04:39:37Z", "marches_lus": 1440, "transactions_gardees": 49850, "marches_en_echec": 0, "restants": 28161, "deja_faits": 0, "delai": 0.1, "http": {"ok": 1459, "echecs": 0, "429": 0, "derniere_erreur": ""}}
+{"debut": "2026-12-08T04:39:40Z", "fin": "2026-12-08T05:28:35Z", "marches_lus": 28161, "transactions_gardees": 776242, "marches_en_echec": 0, "restants": 0, "deja_faits": 1440, "delai": 0.1, "http": {"ok": 28760, "echecs": 0, "429": 0, "derniere_erreur": ""}}
