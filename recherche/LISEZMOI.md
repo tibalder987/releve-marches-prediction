@@ -11,6 +11,7 @@ Lecture seule : API publiques, aucun compte, aucun ordre.
 | `recherche_analyse.py` | Hypothèses H3 à H8 et H12 sur ces extractions, en découverte puis en validation. |
 | `recherche_trades_analyse.py` | Hypothèses H1, H2, H2b et H10 sur les transactions réelles. |
 | `recherche_trades_moment.py` | Lecture exploratoire, écrite après la validation : H10 selon le moment (heures depuis le début du match, avant ou après la fin prévue). Ne prouve rien. |
+| `recherche_recompenses.py` | Récompenses de liquidité marché par marché (fichiers `mko-*.json` de la piste 1), choix fait d'après la veille. Exploratoire. |
 
 Coupure : découverte avant le 01/12/2026 00:00 UTC, validation ensuite.
 
@@ -23,6 +24,9 @@ python3 -I recherche_analyse.py /tmp/carnets.json validation
 python3 -I recherche_trades_analyse.py file/recherche data file/pistes_polymarket/reglements.jsonl.gz decouverte
 python3 -I recherche_trades_analyse.py file/recherche data file/pistes_polymarket/reglements.jsonl.gz validation
 python3 -I recherche_trades_moment.py file/recherche data file/pistes_polymarket/reglements.jsonl.gz
+python3 -I recherche_recompenses.py file/pistes_polymarket
 ```
+
+Le modèle à plusieurs critères (H9) a été calculé en ligne de commande et n'est pas versé ici : il est rejeté (sur-ajustement).
 
 Les résultats et leur lecture sont dans le document, section « Recherche élargie ».
