@@ -14,6 +14,8 @@
     {"id", "s": "v2" | "v1" | "0" (source, "0" = aucune transaction rendue), "n": transactions lues,
      "x": 1 si les 10 pages n'ont pas suffi, "tr": [[heure (s), indice de l'issue, 1 si le preneur achète, prix, parts]]}
   et fait.txt (marchés lus).
+Relecture : si <dir>/relister.json existe ([[début, fin], ...]), ces périodes sont relues jour par jour et les marchés
+  manquants ajoutés (marches-R*.jsonl.gz) ; sert quand une première liste s'est arrêtée trop tôt (mars 2026).
 Première tranche (pas encore d'etat.jsonl dans --dir) : 240 s d'essai, qui lit aussi les transactions de quelques
 marchés déjà listés. Code de sortie : 4 s'il reste du travail, 0 sinon, 5 si les API ne répondent pas.
 """
@@ -141,12 +143,12 @@ def map_market(m):
     return out
 
 
-def fenetres(debut, fin):
+def fenetres(debut, fin, jours=FENETRE_J):
     a = datetime.fromisoformat(debut).replace(tzinfo=timezone.utc)
     b = datetime.fromisoformat(fin).replace(tzinfo=timezone.utc)
     out = []
     while a < b:
-        c = min(b, a + timedelta(days=FENETRE_J))
+        c = min(b, a + timedelta(days=jours))
         out.append((a.strftime("%Y-%m-%dT%H:%M:%SZ"), c.strftime("%Y-%m-%dT%H:%M:%SZ")))
         a = c
     return out
@@ -154,7 +156,7 @@ def fenetres(debut, fin):
 
 def lister(w, d, echantillon):
     """Liste une fenêtre ; rend (nombre lu, marchés gardés) ou None si l'API refuse."""
-    cur, lus, gardes, pages = None, 0, [], 0
+    cur, lus, gardes, pages, vides = None, 0, [], 0, 0
     while True:
         url = f"{GAMMA}?closed=true&limit={LIMIT[0]}&volume_num_min=10000&end_date_min={w[0]}&end_date_max={w[1]}"
         if cur:
@@ -181,7 +183,8 @@ def lister(w, d, echantillon):
             if x:
                 gardes.append(x)
         cur = j.get("next_cursor") if isinstance(j, dict) else None
-        if not cur or not ms or pages >= 2000:
+        vides = vides + 1 if not ms else 0
+        if not cur or vides >= 50 or pages >= 2000:     # une page vide n'arrête pas la lecture si un curseur suit
             return lus, gardes
 
 
@@ -319,6 +322,42 @@ def main():
     if echantillon:
         json.dump(echantillon, open(os.path.join(a.dir, "echantillon.json"), "w"), ensure_ascii=False, indent=1)
     liste_finie = all(w[0] in faites for w in toutes)
+
+    # ---- étape 1 bis : relecture jour par jour des périodes listées dans relister.json (liste incomplète la 1re fois)
+    rel_path = os.path.join(a.dir, "relister.json")
+    rel_fait_path = os.path.join(a.dir, "relister_fait.txt")
+    if liste_finie and os.path.exists(rel_path):
+        rel_fait = set(open(rel_fait_path).read().split()) if os.path.exists(rel_fait_path) else set()
+        jours = []
+        for deb, fin in json.load(open(rel_path)):
+            jours += fenetres(deb, fin, 1)
+        connus = set()
+        for p in glob.glob(os.path.join(a.dir, "marches-*.jsonl.gz")):
+            with gzip.open(p, "rt") as f:
+                for line in f:
+                    try:
+                        connus.add(json.loads(line)["id"])
+                    except Exception:
+                        pass
+        for w in jours:
+            if w[0] in rel_fait or stop(600):
+                continue
+            r = lister(w, a.dir, None)
+            if r is None:
+                continue
+            lus, gardes = r
+            neufs = [m for m in gardes if m["id"] not in connus]
+            with gzip.open(os.path.join(a.dir, "marches-R" + w[0][:10].replace("-", "") + ".jsonl.gz"), "wt") as f:
+                for m in neufs:
+                    f.write(json.dumps(m, separators=(",", ":"), ensure_ascii=False) + "\n")
+            connus.update(m["id"] for m in neufs)
+            with open(fen_path, "a") as f:
+                f.write(json.dumps({"w": w, "relecture": 1, "lus": lus, "gardes": len(gardes), "nouveaux": len(neufs)}) + "\n")
+            with open(rel_fait_path, "a") as f:
+                f.write(w[0] + "\n")
+            rel_fait.add(w[0])
+        if any(w[0] not in rel_fait for w in jours):
+            liste_finie = False
 
     # ---- étape 2 : transactions
     ms = charger_marches(a.dir)
