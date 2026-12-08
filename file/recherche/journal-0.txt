@@ -1,0 +1,1 @@
+{"debut": "2026-12-08T04:37:01Z", "fin": "2026-12-08T04:39:37Z", "marches_lus": 1440, "transactions_gardees": 49850, "marches_en_echec": 0, "restants": 28161, "deja_faits": 0, "delai": 0.1, "http": {"ok": 1459, "echecs": 0, "429": 0, "derniere_erreur": ""}}
