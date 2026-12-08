@@ -1,0 +1,37 @@
+Sortie de : python3 -I recherche_pose_validation.py file/recherche/histo (état du dépôt bddcc36, 08/12/2026 11:40 UTC)
+
+=== VALIDATION : 198824 marchés lus, 5 fichiers
+
+P1 : 55296 achats (37872 événements), 14 pertes : taux 0.025 %, borne haute (98,33 %) 0.048 %, seuil 0.105 % | rendement par mise +0.085 % [+0.066 / +0.099] | résultat +4708 $ pour 5 529 600 $ engagés
+    critère : (a) oui (b) oui (c) oui => RETENUE ; robuste (aucune année négative) : oui
+    par année : 2024 995 achats, 0 pertes, +0.117 % ; 2025 11205 achats, 1 pertes, +0.096 % ; 2026 43096 achats, 13 pertes, +0.082 %
+    en payant un cran de plus (0,001) : -0.015 % [-0.034 / -0.001]
+    durée achat -> clôture : médiane 1.4 h, 9e décile 3.0 h, moyenne 2.1 h ; rendement par jour immobilisé ≈ +0.989 %
+      perte 2025-09-14 08:45 UTC  0.9990  paie 0.0  cfb      Southern Illinois vs UT Martin
+      perte 2026-01-13 21:30 UTC  0.9990  paie 0.0  cs2      Counter-Strike: Aurora Gaming vs HOTU - Map 2 Winner
+      perte 2026-01-13 21:30 UTC  0.9990  paie 0.0  cs2      Games Total: O/U 2.5
+      perte 2026-01-27 20:55 UTC  0.9990  paie 0.0  cs2      Counter-Strike: Aurora Young Blood vs Endless Journey (BO3) - Exort Series Main Stage
+      perte 2026-01-28 05:38 UTC  0.9990  paie 0.5  atp      Set Handicap: Djokovic (-2.5) vs Musetti (+2.5)
+      perte 2026-01-28 06:22 UTC  0.9990  paie 0.5  atp      Set Handicap: Djokovic (-1.5) vs Musetti (+1.5)
+      perte 2026-02-13 20:15 UTC  0.9990  paie 0.5  lol      LoL: SPIKE Syndicate vs BeFive (BO3) - EBL Regular Season
+      perte 2026-02-13 20:21 UTC  0.9990  paie 0.5  lol      LoL: SPIKE Syndicate vs BeFive - Game 1 Winner
+      perte 2026-03-13 13:43 UTC  0.9958  paie 0.5  dota2    Dota 2: Yangon Galacticos vs Ivory (BO3) - EPL World Series Southeast Asia Group Stage
+      perte 2026-04-11 22:59 UTC  0.9990  paie 0.5  ufc      UFC 327: Chris Padilla vs. MarQuel Mederos (Lightweight, Early Prelims)
+      perte 2026-07-25 05:21 UTC  0.9990  paie 0.0  mlb      Spread: San Francisco Giants (-1.5)
+      perte 2026-07-25 05:26 UTC  0.9990  paie 0.0  mlb      Los Angeles Angels vs. San Francisco Giants: O/U 13.5
+      perte 2026-10-24 03:21 UTC  0.9990  paie 0.0  mlb      Tampa Bay Rays vs. Milwaukee Brewers: O/U 4.5
+      perte 2026-10-25 16:32 UTC  0.9990  paie 0.0  nfl      Steelers vs. Saints: O/U 26.5
+
+P2 : 8540 achats (7349 événements), 56 pertes : taux 0.656 %, borne haute (98,33 %) 0.900 %, seuil 0.927 % | rendement par mise +0.310 % [+0.078 / +0.495] | résultat +2643 $ pour 854 000 $ engagés
+    critère : (a) oui (b) oui (c) oui => RETENUE ; robuste (aucune année négative) : oui
+    par année : 2024 234 achats, 0 pertes, +0.894 % ; 2025 2161 achats, 7 pertes, +0.611 % ; 2026 6145 achats, 49 pertes, +0.181 %
+    en payant un cran de plus (0,001) : +0.208 % [-0.023 / +0.394]
+    durée achat -> clôture : médiane 2.1 h, 9e décile 4.1 h, moyenne 3.4 h ; rendement par jour immobilisé ≈ +2.154 %
+
+P3 : 3295 achats (2134 événements), 54 pertes : taux 1.639 %, borne haute (98,33 %) 2.258 %, seuil 1.594 % | rendement par mise -0.045 % [-0.625 / +0.509] | résultat -149 $ pour 329 500 $ engagés
+    critère : (a) oui (b) non (c) non => NON RETENUE ; robuste (aucune année négative) : non
+    par année : 2024 606 achats, 8 pertes, +0.368 % ; 2025 1308 achats, 24 pertes, -0.262 % ; 2026 1381 achats, 22 pertes, -0.022 %
+    en payant un cran de plus (0,001) : -0.147 % [-0.726 / +0.407]
+    durée achat -> clôture : médiane 13.1 h, 9e décile 95.7 h, moyenne 57.7 h ; rendement par jour immobilisé ≈ -0.019 %
+
+(Liste des pertes de P2 et P3 : relancer le script.)

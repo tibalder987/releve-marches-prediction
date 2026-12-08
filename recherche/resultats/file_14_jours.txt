@@ -1,0 +1,12 @@
+Sortie de : python3 -I recherche_file_pose.py data file/recherche file/pistes_polymarket/reglements.jsonl.gz (14 jours de carnets, 23/11-07/12/2026 ; lecture exploratoire)
+
+règle  façon                  tentatives  servis  (taux)   pertes  résultat par ordre servi
+P1    A file                      139       48  ( 34.5 %)      0   +0.305 $ (+0.305 %)
+P1    B un cran au-dessus         139       29  ( 20.9 %)      0   +0.252 $ (+0.252 %)
+P1    C première vente            139       88  ( 63.3 %)      0   +0.171 $ (+0.171 %)
+P2    A file                      473       84  ( 17.8 %)      0   +0.807 $ (+0.807 %)
+P2    B un cran au-dessus         473      107  ( 22.6 %)      0   +0.740 $ (+0.740 %)
+P2    C première vente            473      120  ( 25.4 %)      0   +0.821 $ (+0.821 %)
+P3    A file                       88        8  (  9.1 %)      0   +1.808 $ (+1.808 %)
+P3    B un cran au-dessus          88        9  ( 10.2 %)      0   +1.730 $ (+1.730 %)
+P3    C première vente            88        4  (  4.5 %)      0   +1.728 $ (+1.728 %)
