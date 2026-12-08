@@ -1,0 +1,42 @@
+{"w": ["2023-11-23T00:00:00Z", "2023-12-08T00:00:00Z"], "lus": 35, "gardes": 35, "classes": {"autres": 33, "sport": 2}}
+{"w": ["2023-12-08T00:00:00Z", "2023-12-23T00:00:00Z"], "lus": 10, "gardes": 10, "classes": {"autres": 10}}
+{"w": ["2023-12-23T00:00:00Z", "2024-01-07T00:00:00Z"], "lus": 109, "gardes": 106, "classes": {"autres": 97, "crypto": 8, "meteo": 1}}
+{"w": ["2024-01-07T00:00:00Z", "2024-01-22T00:00:00Z"], "lus": 77, "gardes": 77, "classes": {"autres": 50, "crypto": 16, "sport_heure": 11}}
+{"w": ["2024-01-22T00:00:00Z", "2024-02-06T00:00:00Z"], "lus": 115, "gardes": 115, "classes": {"autres": 102, "crypto": 10, "sport_heure": 2, "sport": 1}}
+{"w": ["2024-02-06T00:00:00Z", "2024-02-21T00:00:00Z"], "lus": 78, "gardes": 78, "classes": {"autres": 77, "sport": 1}}
+{"w": ["2024-02-21T00:00:00Z", "2024-03-07T00:00:00Z"], "lus": 177, "gardes": 177, "classes": {"autres": 156, "crypto": 19, "sport": 2}}
+{"w": ["2024-03-07T00:00:00Z", "2024-03-22T00:00:00Z"], "lus": 94, "gardes": 94, "classes": {"autres": 86, "crypto": 7, "sport": 1}}
+{"w": ["2024-03-22T00:00:00Z", "2024-04-06T00:00:00Z"], "lus": 134, "gardes": 134, "classes": {"sport": 11, "autres": 101, "crypto": 22}}
+{"w": ["2024-04-06T00:00:00Z", "2024-04-21T00:00:00Z"], "lus": 87, "gardes": 87, "classes": {"autres": 67, "sport": 13, "crypto": 6, "sport_heure": 1}}
+{"w": ["2024-04-21T00:00:00Z", "2024-05-06T00:00:00Z"], "lus": 144, "gardes": 144, "classes": {"autres": 108, "crypto": 7, "meteo": 4, "sport": 10, "sport_heure": 15}}
+{"w": ["2024-05-06T00:00:00Z", "2024-05-21T00:00:00Z"], "lus": 127, "gardes": 127, "classes": {"autres": 112, "sport": 6, "crypto": 4, "sport_heure": 5}}
+{"w": ["2024-05-21T00:00:00Z", "2024-06-05T00:00:00Z"], "lus": 174, "gardes": 174, "classes": {"autres": 136, "crypto": 22, "sport": 9, "sport_heure": 3, "meteo": 4}}
+{"w": ["2024-06-05T00:00:00Z", "2024-06-20T00:00:00Z"], "lus": 160, "gardes": 158, "classes": {"sport": 26, "autres": 113, "crypto": 6, "sport_heure": 13}}
+{"w": ["2024-06-20T00:00:00Z", "2024-07-05T00:00:00Z"], "lus": 368, "gardes": 363, "classes": {"autres": 267, "crypto": 19, "sport": 29, "meteo": 4, "sport_heure": 44}}
+{"w": ["2024-07-05T00:00:00Z", "2024-07-20T00:00:00Z"], "lus": 223, "gardes": 223, "classes": {"autres": 170, "sport": 16, "crypto": 11, "sport_heure": 26}}
+{"w": ["2024-07-20T00:00:00Z", "2024-08-04T00:00:00Z"], "lus": 236, "gardes": 236, "classes": {"autres": 187, "sport": 11, "crypto": 32, "sport_heure": 6}}
+{"w": ["2024-08-04T00:00:00Z", "2024-08-19T00:00:00Z"], "lus": 353, "gardes": 353, "classes": {"autres": 284, "sport_heure": 36, "sport": 20, "crypto": 13}}
+{"w": ["2024-08-19T00:00:00Z", "2024-09-03T00:00:00Z"], "lus": 585, "gardes": 584, "classes": {"autres": 463, "sport_heure": 75, "crypto": 30, "sport": 11, "meteo": 5}}
+{"w": ["2024-09-03T00:00:00Z", "2024-09-18T00:00:00Z"], "lus": 525, "gardes": 525, "classes": {"autres": 359, "sport_heure": 129, "sport": 18, "crypto": 19}}
+{"w": ["2024-09-18T00:00:00Z", "2024-10-03T00:00:00Z"], "lus": 734, "gardes": 734, "classes": {"autres": 473, "crypto": 29, "sport_heure": 203, "sport": 29}}
+{"w": ["2024-10-03T00:00:00Z", "2024-10-18T00:00:00Z"], "lus": 567, "gardes": 567, "classes": {"autres": 349, "sport": 28, "crypto": 17, "sport_heure": 173}}
+{"w": ["2024-10-18T00:00:00Z", "2024-11-02T00:00:00Z"], "lus": 886, "gardes": 886, "classes": {"autres": 565, "sport_heure": 245, "sport": 27, "crypto": 43, "meteo": 6}}
+{"w": ["2024-11-02T00:00:00Z", "2024-11-17T00:00:00Z"], "lus": 1392, "gardes": 1392, "classes": {"autres": 1055, "sport_heure": 267, "crypto": 18, "sport": 52}}
+{"w": ["2024-11-17T00:00:00Z", "2024-12-02T00:00:00Z"], "lus": 533, "gardes": 533, "classes": {"autres": 206, "sport_heure": 239, "crypto": 68, "meteo": 6, "sport": 14}}
+{"w": ["2024-12-02T00:00:00Z", "2024-12-17T00:00:00Z"], "lus": 670, "gardes": 670, "classes": {"autres": 207, "sport": 48, "crypto": 19, "sport_heure": 396}}
+{"w": ["2024-12-17T00:00:00Z", "2025-01-01T00:00:00Z"], "lus": 1138, "gardes": 1138, "classes": {"autres": 628, "meteo": 12, "crypto": 76, "sport": 40, "sport_heure": 382}}
+{"w": ["2025-01-01T00:00:00Z", "2025-01-16T00:00:00Z"], "lus": 707, "gardes": 707, "classes": {"sport_heure": 339, "sport": 112, "autres": 224, "meteo": 13, "crypto": 19}}
+{"w": ["2025-01-16T00:00:00Z", "2025-01-31T00:00:00Z"], "lus": 859, "gardes": 859, "classes": {"autres": 372, "sport": 25, "sport_heure": 409, "crypto": 25, "meteo": 28}}
+{"w": ["2025-01-31T00:00:00Z", "2025-02-15T00:00:00Z"], "lus": 1223, "gardes": 1223, "classes": {"autres": 580, "sport": 125, "sport_heure": 349, "crypto": 76, "meteo": 93}}
+{"w": ["2025-02-15T00:00:00Z", "2025-03-02T00:00:00Z"], "lus": 964, "gardes": 964, "classes": {"autres": 375, "crypto": 93, "sport_heure": 318, "meteo": 131, "sport": 47}}
+{"w": ["2025-03-02T00:00:00Z", "2025-03-17T00:00:00Z"], "lus": 983, "gardes": 983, "classes": {"autres": 388, "sport_heure": 434, "sport": 33, "crypto": 37, "meteo": 91}}
+{"w": ["2025-03-17T00:00:00Z", "2025-04-01T00:00:00Z"], "lus": 1170, "gardes": 1170, "classes": {"autres": 498, "crypto": 134, "sport_heure": 390, "meteo": 91, "sport": 57}}
+{"w": ["2025-04-01T00:00:00Z", "2025-04-16T00:00:00Z"], "lus": 1161, "gardes": 1161, "classes": {"sport": 165, "autres": 387, "sport_heure": 491, "crypto": 50, "meteo": 68}}
+{"w": ["2025-04-16T00:00:00Z", "2025-05-01T00:00:00Z"], "lus": 1340, "gardes": 1340, "classes": {"sport_heure": 473, "autres": 625, "crypto": 158, "sport": 21, "meteo": 63}}
+{"w": ["2025-05-01T00:00:00Z", "2025-05-16T00:00:00Z"], "lus": 1087, "gardes": 1087, "classes": {"autres": 351, "sport": 108, "crypto": 90, "sport_heure": 421, "meteo": 117}}
+{"w": ["2025-05-16T00:00:00Z", "2025-05-31T00:00:00Z"], "lus": 1558, "gardes": 1558, "classes": {"autres": 544, "sport": 104, "sport_heure": 469, "crypto": 319, "meteo": 122}}
+{"w": ["2025-05-31T00:00:00Z", "2025-06-15T00:00:00Z"], "lus": 2055, "gardes": 2055, "classes": {"autres": 669, "sport": 210, "crypto": 625, "sport_heure": 488, "meteo": 63}}
+{"w": ["2025-06-15T00:00:00Z", "2025-06-30T00:00:00Z"], "lus": 2242, "gardes": 2242, "classes": {"sport": 230, "autres": 506, "sport_heure": 582, "crypto": 877, "meteo": 47}}
+{"w": ["2025-06-30T00:00:00Z", "2025-07-15T00:00:00Z"], "lus": 2467, "gardes": 2467, "classes": {"autres": 917, "sport_heure": 499, "crypto": 908, "sport": 99, "meteo": 44}}
+{"w": ["2025-07-15T00:00:00Z", "2025-07-30T00:00:00Z"], "lus": 2083, "gardes": 2083, "classes": {"autres": 281, "sport_heure": 470, "crypto": 1171, "sport": 108, "meteo": 53}}
+{"w": ["2025-07-30T00:00:00Z", "2025-08-14T00:00:00Z"], "lus": 2750, "gardes": 2750, "classes": {"autres": 491, "sport_heure": 461, "crypto": 1645, "meteo": 65, "sport": 88}}
