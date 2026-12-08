@@ -37,7 +37,8 @@ GAMMA = "https://gamma-api.polymarket.com/markets/keyset"
 DATA = "https://data-api.polymarket.com"
 UA = {"User-Agent": "releve-lecture-seule/1.0", "Accept": "application/json"}
 STAT = {"ok": 0, "echecs": 0, "429": 0, "4xx": 0, "derniere_erreur": ""}
-GAP = [0.08]
+GAP = [0.05]
+GAP_BASE = 0.05
 NEXT = [0.0]
 LOCK = threading.Lock()
 PAGES = 10
@@ -68,6 +69,9 @@ def http_json(url, tries=3):
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40) as r:
                 out = json.loads(r.read().decode())
             STAT["ok"] += 1
+            if STAT["ok"] % 200 == 0 and GAP[0] > GAP_BASE:
+                with LOCK:
+                    GAP[0] = max(GAP_BASE, GAP[0] / 1.2)
             return out
         except urllib.error.HTTPError as e:
             STAT["derniere_erreur"] = f"HTTP {e.code} @ {url[:140]}"
@@ -347,7 +351,7 @@ def main():
 
     if todo:
         with gzip.open(out_path, "at") as out, open(fait_path, "a") as ff:
-            with ThreadPoolExecutor(8) as ex:
+            with ThreadPoolExecutor(10) as ex:
                 for k in range(0, len(todo), 200):
                     if stop():
                         break

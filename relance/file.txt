@@ -1,1 +1,1 @@
-Relance du 08/12/2026 vers 06:20 UTC : mode recherche (recherche.json), test sur 3 ans de la règle figée dans recherche/REGLE_TEST.md.
+Relance du 08/12/2026 vers 06:25 UTC : mode recherche (recherche.json), test sur 3 ans ; seconde exécution mise en file, elle démarre quand la première se termine.
