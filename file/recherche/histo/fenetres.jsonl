@@ -72,3 +72,26 @@
 {"w": ["2026-10-23T00:00:00Z", "2026-11-07T00:00:00Z"], "lus": 23128, "gardes": 23128, "classes": {"autres": 2719, "sport": 197, "sport_heure": 12913, "crypto": 6747, "meteo": 552}}
 {"w": ["2026-11-07T00:00:00Z", "2026-11-22T00:00:00Z"], "lus": 19342, "gardes": 19342, "classes": {"autres": 509, "sport": 58, "sport_heure": 11843, "meteo": 317, "crypto": 6615}}
 {"w": ["2026-11-22T00:00:00Z", "2026-11-23T00:00:00Z"], "lus": 1800, "gardes": 1800, "classes": {"sport": 12, "autres": 36, "sport_heure": 1301, "crypto": 431, "meteo": 20}}
+{"w": ["2026-03-04T00:00:00Z", "2026-03-05T00:00:00Z"], "relecture": 1, "lus": 1298, "gardes": 1298, "nouveaux": 0}
+{"w": ["2026-03-05T00:00:00Z", "2026-03-06T00:00:00Z"], "relecture": 1, "lus": 122, "gardes": 122, "nouveaux": 0}
+{"w": ["2026-03-06T00:00:00Z", "2026-03-07T00:00:00Z"], "relecture": 1, "lus": 152, "gardes": 152, "nouveaux": 0}
+{"w": ["2026-03-07T00:00:00Z", "2026-03-08T00:00:00Z"], "relecture": 1, "lus": 176, "gardes": 176, "nouveaux": 0}
+{"w": ["2026-03-08T00:00:00Z", "2026-03-09T00:00:00Z"], "relecture": 1, "lus": 136, "gardes": 136, "nouveaux": 0}
+{"w": ["2026-03-09T00:00:00Z", "2026-03-10T00:00:00Z"], "relecture": 1, "lus": 192, "gardes": 192, "nouveaux": 0}
+{"w": ["2026-03-10T00:00:00Z", "2026-03-11T00:00:00Z"], "relecture": 1, "lus": 132, "gardes": 132, "nouveaux": 0}
+{"w": ["2026-03-11T00:00:00Z", "2026-03-12T00:00:00Z"], "relecture": 1, "lus": 114, "gardes": 114, "nouveaux": 0}
+{"w": ["2026-03-12T00:00:00Z", "2026-03-13T00:00:00Z"], "relecture": 1, "lus": 84, "gardes": 84, "nouveaux": 0}
+{"w": ["2026-03-13T00:00:00Z", "2026-03-14T00:00:00Z"], "relecture": 1, "lus": 110, "gardes": 110, "nouveaux": 0}
+{"w": ["2026-03-14T00:00:00Z", "2026-03-15T00:00:00Z"], "relecture": 1, "lus": 248, "gardes": 248, "nouveaux": 0}
+{"w": ["2026-03-15T00:00:00Z", "2026-03-16T00:00:00Z"], "relecture": 1, "lus": 303, "gardes": 303, "nouveaux": 0}
+{"w": ["2026-03-16T00:00:00Z", "2026-03-17T00:00:00Z"], "relecture": 1, "lus": 192, "gardes": 192, "nouveaux": 0}
+{"w": ["2026-03-17T00:00:00Z", "2026-03-18T00:00:00Z"], "relecture": 1, "lus": 188, "gardes": 188, "nouveaux": 0}
+{"w": ["2026-03-18T00:00:00Z", "2026-03-19T00:00:00Z"], "relecture": 1, "lus": 200, "gardes": 200, "nouveaux": 0}
+{"w": ["2026-03-19T00:00:00Z", "2026-03-20T00:00:00Z"], "relecture": 1, "lus": 180, "gardes": 180, "nouveaux": 0}
+{"w": ["2026-03-20T00:00:00Z", "2026-03-21T00:00:00Z"], "relecture": 1, "lus": 180, "gardes": 180, "nouveaux": 0}
+{"w": ["2026-03-21T00:00:00Z", "2026-03-22T00:00:00Z"], "relecture": 1, "lus": 267, "gardes": 267, "nouveaux": 0}
+{"w": ["2026-03-22T00:00:00Z", "2026-03-23T00:00:00Z"], "relecture": 1, "lus": 97, "gardes": 97, "nouveaux": 0}
+{"w": ["2026-03-23T00:00:00Z", "2026-03-24T00:00:00Z"], "relecture": 1, "lus": 36, "gardes": 36, "nouveaux": 0}
+{"w": ["2026-03-24T00:00:00Z", "2026-03-25T00:00:00Z"], "relecture": 1, "lus": 21, "gardes": 21, "nouveaux": 0}
+{"w": ["2026-03-25T00:00:00Z", "2026-03-26T00:00:00Z"], "relecture": 1, "lus": 48, "gardes": 48, "nouveaux": 0}
+{"w": ["2026-03-26T00:00:00Z", "2026-03-27T00:00:00Z"], "relecture": 1, "lus": 627, "gardes": 627, "nouveaux": 0}
