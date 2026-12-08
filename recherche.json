@@ -1,1 +1,1 @@
-[["recherche_trades.py", "--dir", "{dir}", "--data", "data", "--max-seconds", "{seconds}"]]
+[["recherche_histo.py", "--dir", "{dir}/histo", "--debut", "2023-11-23", "--fin", "2026-11-23", "--max-seconds", "{seconds}"]]

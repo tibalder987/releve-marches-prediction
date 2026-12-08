@@ -1,1 +1,1 @@
-Relance du 08/12/2026 à 04:50 UTC : mode recherche (recherche.json), lecture des transactions publiques.
+Relance du 08/12/2026 vers 06:20 UTC : mode recherche (recherche.json), test sur 3 ans de la règle figée dans recherche/REGLE_TEST.md.
